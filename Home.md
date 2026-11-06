@@ -1,0 +1,1 @@
+Welcome to the Ultimate S Wiki! Below are patch notes for the most recent updates.
